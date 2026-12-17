@@ -22,7 +22,7 @@ This repository contains only copies of the latest versions of the aforementione
 
 ## Project Documentation
 
-There is the tutorial in which described all the theory behind the calculator: binary arithmetic, software emulation of floating point, input/output etc.). It can be find [here](docs/Hardware%20Calculator%20From%20Scratch.%20The%20Tutorial.odt).
+There is the tutorial in which described all the theory behind the calculator: binary arithmetic, software emulation of floating point, input/output etc.). It can be found [here](docs/Hardware%20Calculator%20From%20Scratch.%20The%20Tutorial.odt).
 
 This project also includes a fully functioning simulation in Proteus, which you can find [here](docs/HardwareCalculatorFromScratch.pdsprj):
 
